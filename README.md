@@ -114,3 +114,7 @@ Building configuration...
 ## Archivos del Repositorio
 * [`configs/S1-initial-hardening.cfg`](configs/S1-initial-hardening.cfg): Bloque limpio listo para importar en CLI de Switch 1.
 * [`configs/S2-svi-management.cfg`](configs/S2-svi-management.cfg): Bloque limpio de direccionamiento SVI para Switch 2.
+
+Guía técnica y scripts de configuración para el aprovisionamiento inicial, endurecimiento de seguridad (hardening) y gestión administrativa mediante SVI (VLAN 1) en switches Cisco IOS.
+
+Topics (etiquetas para visibilidad):cisco cisco-ios ccna packet-tracer networking network-security vlan switch-configuration noc infrastructure
